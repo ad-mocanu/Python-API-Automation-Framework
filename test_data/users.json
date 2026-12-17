@@ -1,0 +1,11 @@
+{
+    "valid_user": {
+        "name": "QA Tester",
+        "username": "qa_tester",
+        "email": "qa@test.com"
+    },
+    "invalid_user": {
+        "name": "Invalid User",
+        "username": "invalid_user"
+    }
+}

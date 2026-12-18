@@ -27,22 +27,18 @@ The project demonstrates API testing practices, reusable validation functions, t
 - Centralized logging
 - HTML test execution reports
 
-## Test Reporting
-
-HTML reports are generated using pytest-html.
-
-To generate a report:
-
-```bash
-pytest --html=reports/report.html --self-contained-html
-```
-
 ## Installation
 
 Clone the repository:
 
 ```bash
-git clone YOUR_REPOSITORY_URL
+git clone https://github.com/ad-mocanu/Python-API-Automation-Framework.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd Python-API-Automation-Framework
 ```
 
 Install dependencies:
@@ -59,7 +55,25 @@ Run all tests:
 pytest -v
 ```
 
+## Test Reporting
+
+HTML reports are generated using pytest-html.
+
+Create the reports directory:
+
+```bash
+mkdir reports
+```
+
+Generate the HTML report:
+
+```bash
+pytest --html=reports/report.html --self-contained-html
+```
+
 ## Project Structure
+
+```text
 Python API Automation Framework/
 ├── api/
 │   └── users_api.py
@@ -80,7 +94,7 @@ Python API Automation Framework/
 ├── pytest.ini
 ├── README.md
 └── requirements.txt
-
+```
 
 ## Author
 
